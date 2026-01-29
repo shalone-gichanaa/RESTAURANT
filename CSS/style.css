@@ -1,0 +1,149 @@
+/* General styling the nav bar*/
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    line-height: 1.6;
+}
+
+nav{
+    background: lightgreen;
+    padding: 1em 0;
+}
+
+nav ul{
+    list-style: none;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li{
+    margin: 0 15px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: brown;
+    font-weight: bold;
+}
+
+nav ul li a:hover{
+    background: lightcoral;
+    border-radius: 2px;
+}
+
+/* Hero section */
+.Hero img{
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    display: block;
+}
+
+/* About section */
+.About{
+    text-align: center;
+    padding: 3em 2em;
+    background: lightgreen;
+}
+.About h1{
+    font-size: 2.5em;
+    color: brown;
+}
+.About p{
+    font-size: 1.2em;
+    max-width: 800px;
+    margin: 0.5em auto;
+}
+
+/* Menu section */
+.menu{
+    background: lightsalmon;
+    text-align: center;
+    padding: 3em 2em;
+}
+.menu h2{
+    font-size: 2em;
+    margin-bottom: 1em;
+    color: green;
+}
+.menu-items{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+}
+.menu-item{
+    background-color: aqua;
+    padding: 1em;
+    border-radius: 10px;
+    width: 200px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+.menu-item img{
+    border-radius: 5px;
+    margin-bottom: 0.5em;
+}
+.menu-item h3{
+    margin: 0.5em 0;
+    color: darkorchid;
+}
+
+form input,
+form select,
+form textarea {
+    grid-column: 2 / 3;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+form input[type="submit"] {
+    grid-column: 1 / 3;
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+}
+
+/* Opening Hours Section */
+.hours {
+    background: #34495e;
+    color: #fff;
+    text-align: center;
+    padding: 2em;
+}
+
+.hours h2 {
+    font-size: 2em;
+    margin-bottom: 1em;
+}
+
+.hours p {
+    font-size: 1.2em;
+}
+
+/* Footer */
+footer {
+    background: #2c3e50;
+    color: #fff;
+    text-align: center;
+    padding: 1em 0;
+}
+
+footer p {
+    margin: 0.5em 0;
+}
+
+footer a {
+    color: #ecf0f1;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
